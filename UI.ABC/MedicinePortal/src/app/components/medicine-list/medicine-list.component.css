@@ -1,0 +1,87 @@
+.container {
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.search-input-container {
+  position: relative;
+  display: flex;
+}
+
+.search-bar {
+  padding: 8px 30px 8px 12px;
+  width: 300px;
+  height: 38px;
+  box-sizing: border-box; 
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+.clear-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #999;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1;
+  user-select: none;
+}
+
+.clear-icon:hover {
+  color: #333;
+}
+
+.search-button {
+  padding: 0 16px;
+  height: 38px;
+  box-sizing: border-box;
+  background-color: #007bff;
+  color: white;
+  border: 1px solid #007bff;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.search-button:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+.search-button:active {
+  background-color: #004085;
+}
+
+.medicine-grid {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.medicine-grid th, .medicine-grid td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.expired-soon {
+  background-color: #ffcccc !important;
+  color: #900;
+}
+
+.low-stock {
+  background-color: #fff3cd !important;
+  color: #856404;
+}
