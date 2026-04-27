@@ -1,0 +1,8 @@
+@ABCWebApi_HostAddress = http://localhost:5015
+
+GET {{ABCWebApi_HostAddress}}/api/Medicine/GetAllMedicine
+Accept: application/json
+
+###
+GET {{ABCWebApi_HostAddress}}/api/Medicine/GetMedicine/xyZ
+Accept: application/json
